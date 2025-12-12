@@ -1,11 +1,12 @@
 import { Tabs, TabList, Tab } from '@chakra-ui/react';
+
 export default function PersonTypeSelector({ personType, setPersonType }) {
 	const tabs = ['Фіз. особа', 'Юр. особа'];
+
 	return (
 		<Tabs
 			index={personType}
 			variant="soft-rounded"
-			value={personType}
 			onChange={setPersonType}
 			mb={8}
 		>
@@ -24,7 +25,12 @@ export default function PersonTypeSelector({ personType, setPersonType }) {
 						key={tab}
 						value={tab}
 						borderRadius={0}
-						_selected={{ bg: 'primaryDark', color: 'white' }}
+						transition="all 0.25s ease"
+						_selected={{
+							bg: 'primaryDark',
+							color: 'white',
+							transition: 'all 0.25s ease',
+						}}
 						_focus={{ boxShadow: 'none' }}
 						_focusVisible={{ boxShadow: 'none' }}
 					>

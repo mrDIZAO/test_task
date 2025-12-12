@@ -63,11 +63,23 @@ export default function HelpTypeTabs({ register, errors }) {
 						as={HStack}
 						w="100%"
 						maxW="300px"
-						_selected={{ bg: 'transparent', color: 'white' }}
+						cursor="pointer"
+						transition="all 0.2s ease"
 						_focus={{ boxShadow: 'none' }}
 						_focusVisible={{ boxShadow: 'none' }}
-						_hover={{ bg: 'transparent' }}
-						cursor="pointer"
+						_selected={{ bg: 'transparent', color: 'white' }}
+						_hover={{
+							'& > div': {
+								borderColor: 'primary',
+								transform: 'translateY(-3px)',
+							},
+							'& p': {
+								color: 'primaryDark',
+							},
+							'& svg': {
+								color: 'primary',
+							},
+						}}
 					>
 						<Center
 							bg={tab === index ? 'primary' : 'transparent'}
@@ -76,6 +88,7 @@ export default function HelpTypeTabs({ register, errors }) {
 							borderColor={tab === index ? 'primary' : 'gray.300'}
 							borderRadius="10"
 							color={tab === index ? 'white' : 'lightBlue'}
+							transition="all 0.25s ease"
 							_after={
 								tab === index &&
 								!isMobile && {
@@ -112,6 +125,7 @@ export default function HelpTypeTabs({ register, errors }) {
 						<Text
 							color={tab === index ? 'primaryDark' : 'lightBlue'}
 							fontWeight="800"
+							transition="all 0.2s ease"
 						>
 							{type.name}
 						</Text>

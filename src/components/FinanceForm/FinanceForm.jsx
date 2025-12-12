@@ -64,7 +64,7 @@ export default function DonationForm() {
 				</Text>
 				<HelpTypeTabs register={register} errors={errors} />
 
-				<Box textAlign="center" mt={8}>
+				<Box textAlign="center" mt={8} mb={{ base: 8, md: 0 }}>
 					<Button
 						bg="linear-gradient(90deg, #E83B52 0%, #6F55E0 100%)"
 						color="white"

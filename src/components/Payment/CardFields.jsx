@@ -79,6 +79,7 @@ export default function CardFields({ register, errors }) {
 								textAlign="center"
 								fontWeight="600"
 								size="lg"
+								p="0"
 							/>
 						</GridItem>
 					))}
