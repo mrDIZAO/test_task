@@ -77,7 +77,7 @@ export default function HelpTypeTabs({ register, errors }) {
 								color: 'primaryDark',
 							},
 							'& svg': {
-								color: 'primary',
+								color: 'primaryDark',
 							},
 						}}
 					>
